@@ -1,0 +1,104 @@
+# ─── Environment & Secrets ──────────────────────────────────────────
+.env
+*.env.local
+*.env.*.local
+
+# ─── Python ─────────────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+ENV/
+env/
+
+# ─── Jupyter ────────────────────────────────────────────────────────
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# ─── Résultats générés (plots, modèles sauvegardés) ─────────────────
+results/**/*.png
+results/**/*.jpg
+results/**/*.svg
+results/**/*.pkl
+
+# ─── Data Lake — uploaded / processed artefacts ─────────────────────
+site_bio_marine/uploads_tmp/
+site_bio_marine/data_traite/
+
+# ─── Données dupliquées (référence canonique : Data/) ────────────────
+SML/Data/
+
+# ─── Gros fichiers eucaryotes (> 100 MB, hors limite GitHub) ─────────
+Data/OTUtable_euksV1V2.txt
+Data/OTUtable_euksV4.txt
+Data/OTUtable_euksV9.txt
+
+# ─── MinIO local volume ──────────────────────────────────────────────
+infrastructure/localstack/localstack-data/
+infrastructure/localstack/*.txt
+
+# ─── macOS & éditeurs ────────────────────────────────────────────────
+.DS_Store
+**/.DS_Store
+.Rhistory
+**/.Rhistory
+*.log
+texput.log
+
+# ─── Poetry ──────────────────────────────────────────────────────────
+poetry.lock
+
+# ─── Airflow logs ────────────────────────────────────────────────────
+infrastructure/airflow/logs/
+
+# ─── Spark / Java ────────────────────────────────────────────────────
+derby.log
+metastore_db/
+
+# ─── LaTeX compilation artefacts ────────────────────────────────────
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.xdy
+_minted-*/
+
+# ─── macOS system files ──────────────────────────────────────────────
+.DS_Store
+.AppleDouble
+Icon
+
+# ─── IDE / Editor ────────────────────────────────────────────────────
+.vscode/settings.json
+.idea/
+*.swp
+*.swo
+*~
+
+# ─── Pytest / Coverage ───────────────────────────────────────────────
+.pytest_cache/
+.coverage
+htmlcov/
+

@@ -1,0 +1,15 @@
+streamlit
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn
+plotly
+minio
+networkx
+umap-learn
+scipy
+statsmodels
+pyyaml
+scikit-bio
+shap
